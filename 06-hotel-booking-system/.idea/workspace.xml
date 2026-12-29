@@ -1,0 +1,174 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="AgentSessionsTreeProjectOrder">{}</component>
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="SELECTIVE" />
+  </component>
+  <component name="ChangeListManager">
+    <list default="true" id="456f7ac2-31b7-458e-8e56-904d1d5f92ff" name="Changes" comment="">
+      <change afterPath="$PROJECT_DIR$/src/com/hotle/Application.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/com/hotle/Main.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/com/hotle/model/Room.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/com/hotle/model/RoomStatus.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/com/hotle/model/RoomType.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../01-student-management-system/README.md" beforeDir="false" />
+    </list>
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="FileTemplateManagerImpl">
+    <option name="RECENT_TEMPLATES">
+      <list>
+        <option value="Class" />
+        <option value="Enum" />
+      </list>
+    </option>
+  </component>
+  <component name="Git.Settings">
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$/.." />
+  </component>
+  <component name="NextEditCompletionFeaturesState">
+    <decayedCancelled>
+      <entry key="MS100" value="7.287503943992066E-8" />
+      <entry key="MS500" value="0.03736936864925387" />
+      <entry key="S2" value="0.4396721331443282" />
+      <entry key="S5" value="0.7201112155942913" />
+      <entry key="S10" value="0.8719904231120155" />
+      <entry key="S30" value="1.6009531416912601" />
+      <entry key="S60" value="3.023491566229184" />
+      <entry key="M2" value="5.945539372287532" />
+      <entry key="M5" value="12.251952999997126" />
+      <entry key="M10" value="18.749311198443333" />
+      <entry key="M15" value="23.682631816214204" />
+      <entry key="M30" value="35.05420919155676" />
+      <entry key="H1" value="49.49419733562527" />
+      <entry key="H2" value="63.34991676139164" />
+      <entry key="H4" value="73.51946334770949" />
+      <entry key="D1" value="84.47273117821246" />
+      <entry key="W1" value="86.63130815685207" />
+    </decayedCancelled>
+    <decayedSelected>
+      <entry key="MS100" value="1.0" />
+      <entry key="MS500" value="1.0" />
+      <entry key="S2" value="1.0000000054390432" />
+      <entry key="S5" value="1.000494934758695" />
+      <entry key="S10" value="1.0228598450240685" />
+      <entry key="S30" value="1.3665467664376538" />
+      <entry key="S60" value="1.8224289058469334" />
+      <entry key="M2" value="2.272434936893716" />
+      <entry key="M5" value="2.77654689231026" />
+      <entry key="M10" value="3.425472426654699" />
+      <entry key="M15" value="4.299078596270645" />
+      <entry key="M30" value="6.902064403152303" />
+      <entry key="H1" value="9.98644059089323" />
+      <entry key="H2" value="12.473094735074035" />
+      <entry key="H4" value="14.078490463537161" />
+      <entry key="D1" value="15.654805354236194" />
+      <entry key="W1" value="15.950031491929117" />
+    </decayedSelected>
+    <decayedShown>
+      <entry key="MS100" value="5.24026846466279E-5" />
+      <entry key="MS500" value="0.14546354081276786" />
+      <entry key="S2" value="0.8913824231911265" />
+      <entry key="S5" value="1.4229558510429146" />
+      <entry key="S10" value="1.7146445424728607" />
+      <entry key="S30" value="2.768185917362906" />
+      <entry key="S60" value="4.635136088620229" />
+      <entry key="M2" value="8.044358304382193" />
+      <entry key="M5" value="14.91817985573204" />
+      <entry key="M10" value="22.100872032111425" />
+      <entry key="M15" value="27.9236885090912" />
+      <entry key="M30" value="41.91842322763489" />
+      <entry key="H1" value="59.45711725729901" />
+      <entry key="H2" value="75.8093769963608" />
+      <entry key="H4" value="87.59051216400012" />
+      <entry key="D1" value="100.12619108060082" />
+      <entry key="W1" value="102.58114457769065" />
+    </decayedShown>
+  </component>
+  <component name="ProjectColorInfo">{
+  &quot;associatedIndex&quot;: 3,
+  &quot;fromUser&quot;: false
+}</component>
+  <component name="ProjectId" id="3O8XPDJa8Ml1X03rsP6ZF50zyNc" />
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent"><![CDATA[{
+  "keyToString": {
+    "ASKED_SHARE_PROJECT_CONFIGURATION_FILES": "true",
+    "Application.Main.executor": "Run",
+    "ModuleVcsDetector.initialDetectionPerformed": "true",
+    "RunOnceActivity.ShowReadmeOnStart": "true",
+    "RunOnceActivity.git.unshallow": "true",
+    "RunOnceActivity.typescript.service.memoryLimit.init": "true",
+    "git-widget-placeholder": "main",
+    "kotlin-language-version-configured": "true",
+    "last_opened_file_path": "/home/abolfazl/Projects/full-stack-java-developer-10-projects/06-hotel-booking-system/output",
+    "node.js.detected.package.eslint": "true",
+    "node.js.detected.package.jshint": "true",
+    "node.js.detected.package.tslint": "true",
+    "node.js.selected.package.eslint": "(autodetect)",
+    "node.js.selected.package.jshint": "",
+    "node.js.selected.package.tslint": "(autodetect)",
+    "nodejs_package_manager_path": "npm",
+    "onboarding.tips.debug.path": "/home/abolfazl/Projects/full-stack-java-developer-10-projects/06-hotel-booking-system/src/Main.java",
+    "project.structure.last.edited": "Project",
+    "project.structure.proportion": "0.15",
+    "project.structure.side.proportion": "0.2",
+    "settings.editor.selected.configurable": "editor.preferences.fonts.default"
+  }
+}]]></component>
+  <component name="RecentsManager">
+    <key name="MoveFile.RECENT_KEYS">
+      <recent name="$PROJECT_DIR$/src/com" />
+      <recent name="$PROJECT_DIR$/src/com/main" />
+    </key>
+    <key name="MoveClassesOrPackagesDialog.RECENTS_KEY">
+      <recent name="com" />
+    </key>
+  </component>
+  <component name="RunManager">
+    <configuration name="Main" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
+      <option name="MAIN_CLASS_NAME" value="com.hotle.Main" />
+      <module name="06-hotel-booking-system" />
+      <extension name="coverage">
+        <pattern>
+          <option name="PATTERN" value="com.hotle.*" />
+          <option name="ENABLED" value="true" />
+        </pattern>
+      </extension>
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <recent_temporary>
+      <list>
+        <item itemvalue="Application.Main" />
+      </list>
+    </recent_temporary>
+  </component>
+  <component name="SharedIndexes">
+    <attachedChunks>
+      <set>
+        <option value="bundled-jdk-30f59d01ecdd-c43a25bc677f-intellij.indexing.shared.core-IU-263.9005.84" />
+      </set>
+    </attachedChunks>
+  </component>
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="456f7ac2-31b7-458e-8e56-904d1d5f92ff" name="Changes" comment="" />
+      <created>1798526142148</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1798526142148</updated>
+    </task>
+    <servers />
+  </component>
+  <component name="TypeScriptGeneratedFilesManager">
+    <option name="version" value="3" />
+  </component>
+</project>
